@@ -1,7 +1,7 @@
 # [LATEST] OpenUtau Expressive
 
 <p align="middle">
-  <img src="https://github.com/user-attachments/assets/0c0b0942-b6ea-4022-a173-c926e9b3114e" width="75%" /> 
+  <img src="https://github.com/user-attachments/assets/26f96da4-6a23-438f-8291-1dcaaffe3617" width="75%" /> 
 </p>
 
 OpenUtau from https://github.com/keirokeer/OpenUtau-DiffSinger-Lunai  
