@@ -1,5 +1,5 @@
 <p align="middle">
-  <img src="https://github.com/user-attachments/assets/26f96da4-6a23-438f-8291-1dcaaffe3617" width="75%" /> 
+  <img src="https://github.com/user-attachments/assets/268b44d4-528d-481e-acfb-3f7da7261c80" width="75%" /> 
 </p>
 
 OpenUtau from https://github.com/keirokeer/OpenUtau-DiffSinger-Lunai  
